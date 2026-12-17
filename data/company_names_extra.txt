@@ -1,0 +1,518 @@
+# Companies from companies_extra.yaml that are watched only as plain careers pages.
+# Run:  python -m jobalert.discover --names data/company_names_extra.txt --out companies_discovered_extra.yaml
+# to find out which of them actually use Greenhouse/Lever/Ashby/SmartRecruiters/Workable (real job data instead of 'page changed').
+3i Infotech
+3M
+_VOIS
+AB InBev
+Accelya
+ACI Worldwide
+Acko
+ADM
+ADP
+AECOM
+AGCO
+Agilent
+Agiliad
+AgroStar
+Akamai
+AkzoNobel
+Alepo
+Allianz
+Aloha Technology
+Alstom
+Alteryx
+Altimetrik
+Altizon
+Amadeus
+Ameriprise Financial
+Amphenol
+Amura Marketing Technologies
+Anchanto
+Aon
+Apex Group
+Apexon
+Apollo Tyres
+AppDirect
+Applied Systems
+Aptara
+Aptiv
+Ather Energy
+AtkinsRealis
+Atos
+Atyeti
+Aurionpro
+Autoliv
+Avalara
+AVL
+Axtria
+B&R Industrial Automation
+Bain
+Bajaj Finserv
+Baker Hughes
+Bank of America
+BASF
+Baxter
+Bayer
+BCG
+BD
+Beckhoff
+Bekaert
+Belden
+Belrise Industries
+Bertrandt
+Bharat Forge
+BigBasket
+Birlasoft
+Black & Veatch
+BlackRock
+Blue Yonder
+BMW Group
+BNP Paribas
+Bobcat
+Bonfiglioli
+BorgWarner
+Boston Scientific
+Brainvire
+Brillio
+Broadcom
+Brose
+BrowserStack
+BT Group
+Bunge
+Bynry
+Carrier
+Cashfree Payments
+Caterpillar
+CCTech
+CEAT
+Celebal Technologies
+Cerence
+CGI
+ChargeZone
+Cigniti
+CitiusTech
+Clarion Technologies
+Clarivate
+Clear
+CleverTap
+Cloud Software Group
+Cloud4C
+CloudThat
+CNH
+Cockroach Labs
+Coditas
+Cohesity
+Comscore
+Comviva
+Concentrix
+Continental
+Corteva
+Course5 Intelligence
+Credit Agricole
+CRIF
+Cropin
+Cyient
+Cytel
+Cytiva
+Dana
+Danaher
+Danfoss
+Darwinbox
+Dassault Systemes
+Data Dynamics
+Datamatics
+DataToBiz
+Decentro
+DeepTek
+Dell Technologies
+Deloitte
+Dematic
+Detect Technologies
+DHL
+Dhoot Transmission
+Diageo
+Digit Insurance
+Donaldson
+Doosan
+Dow
+DP World
+dSPACE
+Duck Creek Technologies
+Duroshox
+DXC Technology
+Dynatrace
+e-Zest
+e2open
+Ecozen
+EDAG
+eInfochips
+ElectroMech
+Electronic Arts
+Elsevier
+Endava
+Ensono
+Enzigma
+Equifax
+ETAS
+Eviden
+EXL
+Experian
+Expleo
+Exponent Energy
+EY
+F5
+Faclon Labs
+FactSet
+FarEye
+Fasal
+FedEx
+Festo
+FEV
+Fibe
+Fidel Softech
+Fidelity International
+Fidelity Investments
+Finastra
+FirstCry
+Flash Electronics
+Flex
+Fluor
+Ford
+FORVIA
+Franklin Templeton
+Frappe Technologies
+Fujitsu
+Futurism Technologies
+Fynd
+Gabriel India
+Garrett Motion
+Gates
+GE Aerospace
+GE HealthCare
+GE Vernova
+General Mills
+General Motors
+Genpact
+GEP
+Gestamp
+GKN Automotive
+GlobalLogic
+Gong
+greytHR
+Grundfos
+GSK
+Haber
+Haier
+Halliburton
+Happiest Minds
+HealthEdge
+Hella
+Hexagon
+HFCL
+Hidden Brains
+Hitachi
+Hitachi Energy
+Hitachi Vantara
+HORIBA
+HP
+HPE
+HSBC
+Hurix Digital
+ICON
+Ideas to Impacts
+IDfy
+ifm
+Igus
+IKF
+Incedo
+Indegene
+Infopro Learning
+Innofied
+Inspira Enterprise
+Intangles
+Intellect Design Arena
+Invesco
+Ipsos
+Jabil
+JAGGAER
+JCB
+JetSynthesys
+Jio
+Johnson Controls
+Josh Software
+Joyson Safety Systems
+Kaleris
+Kalyani Technoforge
+Kantar
+Kazam
+Keka
+Kellanova
+Keyence
+Keywords Studios
+Kinaxis
+Kinetic Engineering
+Kirloskar Oil Engines
+Kissht
+Knorr-Bremse
+Konecranes
+Kore.ai
+KPIT Technologies
+KPMG
+KreditBee
+KSB
+Ksolves
+Kyndryl
+L&T Technology Services
+Labcorp
+LatentView Analytics
+LeadSquared
+Lear
+Lendingkart
+Lenze
+LG Electronics
+Liebherr
+Lloyds Banking Group
+Locus
+LogiNext
+LSEG
+Lumax
+Luxoft
+M2P Fintech
+Mad Street Den
+Maersk
+Magna
+Mahindra & Mahindra
+MAHLE
+Majesco
+Manhattan Associates
+Marelli
+Mars
+Mavenir
+McKinsey
+Mediaocean
+Medtronic
+Merkle
+MetLife
+Michelin
+Minda Corporation
+Mindbowser
+Minfy
+Mobisoft Infotech
+MoEngage
+Molex
+Mondelez
+Moody's
+MosChip
+Mplussoft
+MRI Software
+MSCI
+Multiversity
+Munich Re
+National Instruments
+NatWest Group
+Neilsoft
+Nelito Systems
+Nestle
+NetApp
+Newgen Software
+NewVision Software
+NICE
+Nice Software Solutions
+NielsenIQ
+NimbleWork
+Ninjacart
+Niramai
+Nitor Infotech
+Noccarc
+Nokia
+Nord Drivesystems
+Novartis
+NSK
+NTT DATA
+o9 Solutions
+Ola Electric
+Omron
+OneCard
+OpenText
+Optimum Data Analytics
+Opus Technologies
+Orange Business
+Otis
+Panasonic
+Parexel
+Parker Hannifin
+PeopleStrong
+PepsiCo
+Policybazaar
+PPG
+Praj Industries
+Pratiti Technologies
+Precision Camshafts
+Pricol
+Principal Financial Group
+Progress Software
+Prometteur Solutions
+ProtoTech Solutions
+PTC
+Publicis Groupe
+Publicis Sapient
+Pune Techtrol
+PwC
+Qlik
+Quest Global
+Quick Heal
+Qure.ai
+R Systems
+Radisys
+Radixweb
+Ramco Systems
+Rapid7
+RealPage
+Red Hat
+Redis
+Reliance Industries
+Renault Nissan Technology
+Rexroth
+Ricardo
+Rishabh Software
+Roche
+Rocket Software
+Rohde & Schwarz
+rtCamp
+Rubrik
+S&P Global
+Saama
+Sabre
+SailPoint
+Samsung
+Sandhar Technologies
+Sankey Solutions
+Sanmina
+Sanofi
+Sany India
+Sasken
+Saviant Consulting
+Schaeffler
+Schaeffler India
+Schindler
+Schroders
+Seagate
+Searce
+Securonix
+Serrala
+Setu
+Shiprocket
+Sibros
+SICK
+Siemens Healthineers
+Signzy
+Sika
+Simform
+SKF
+Skoda Auto Volkswagen India
+SLB
+SmartBear
+SMC
+SocialChamps
+Societe Generale
+Softdel
+Softeq
+Sonata Software
+SPEC India
+Splunk
+Springer Nature
+SRV Media
+SS&C Technologies
+Standard Chartered
+State Street
+Stellantis
+Stryker
+Subex
+Sulzer
+Suma Soft
+SUN Mobility
+Sundram Fasteners
+Sungrow
+SuperGaming
+Suprajit Engineering
+SUSE
+Sutherland
+Suzlon
+Swiss Re
+Swisslog
+Syngenta
+Talentica Software
+Tally Solutions
+Tata AutoComp
+Tata Motors
+Tata Play
+TatvaSoft
+TaxBuddy
+TE Connectivity
+Tech Prescient
+Tech9
+Technip Energies
+TechVerito
+Tejas Networks
+Temenos
+Teradata
+Terex
+Tessolve
+Tetra Pak
+Thermo Fisher Scientific
+Thomson Reuters
+TIAA
+Timken
+TK Elevator
+Travelport
+Trellix
+Tricentis
+Tudip Technologies
+Ubisoft
+UKG
+Unbox Robotics
+Unicommerce
+Unilever
+Uno Minda
+UPL
+Upside Learning
+UST
+Valeo
+Vanderlande
+Vayana
+Vayavya Labs
+Vector Informatik
+Veeam
+Veeva Systems
+Verizon
+Vestas
+Vinculum
+Vinsys
+Virtusa
+Visteon
+Vodafone Idea
+Volkswagen Group Technology Solutions India
+Volvo Cars
+Volvo Group
+VTEST
+Vyapar
+Wabtec
+Waters
+Webasto
+Western Digital
+Westernacher Consulting
+Wipro PARI
+WisdmLabs
+WNS
+Wolters Kluwer
+Worley
+WTW
+Xoriant
+YASH Technologies
+Yaskawa
+Yodlee
+Yotta
+ZF
+ZingHR
+Zoho

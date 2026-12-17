@@ -1,0 +1,144 @@
+# ---------- What you are looking for ----------
+profile:
+  name: Vighnesh
+  summary: >
+    Final-semester B.Tech (Computer Science, Data Science specialization).
+    AI/ML intern. Python, SQL, FastAPI, Streamlit, pandas, numpy, RAG,
+    Databricks, Frappe. Looking for internships and fresher roles.
+
+roles:
+  # a job title must contain at least one of these to be considered
+  include_title:
+    - machine learning
+    - "ml "
+    - ml engineer
+    - ai engineer
+    - ai/ml
+    - aiml
+    - artificial intelligence
+    - data scien
+    - data analy
+    - data engineer
+    - analytics
+    - business intelligence
+    - bi developer
+    - nlp
+    - generative ai
+    - genai
+    - llm
+    - deep learning
+    - computer vision
+    - mlops
+    - python developer
+    - big data
+    - etl
+    - databricks
+    - research engineer
+    - "data "          # catch-all, e.g. "Data Associate"
+  exclude_title:
+    - senior
+    - sr.
+    - sr
+    - lead
+    - principal
+    - staff
+    - manager
+    - director
+    - head
+    - architect
+    - vp
+    - consultant
+    - sales
+    - recruiter
+    - "ii"
+    - "iii"
+
+locations:
+  # matched against the job's location text (lowercase substring)
+  include:
+    - pune
+    - pimpri
+    - chinchwad
+    - hinjewadi
+    - kharadi
+    - baner
+    - magarpatta
+    - viman nagar
+    - hadapsar
+    - maharashtra
+    - mumbai
+    - navi mumbai
+    - thane
+    - nagpur
+    - nashik
+    - kolhapur
+    - aurangabad
+    - chhatrapati sambhajinagar
+    - solapur
+    - satara
+    - sangli
+  # Jobs that say only "Remote"/"India"/"Work from home" go to the digest, tagged.
+  # (A bare country name like "India" is treated as unspecified in code; a named city
+  # outside the list above, e.g. "Bengaluru, India", is rejected.)
+  remote_keywords: [remote, work from home, wfh, anywhere in india, pan india]
+
+level:
+  # Title or text signals that a role is for freshers / interns
+  fresher_signals:
+    - intern
+    - internship
+    - trainee
+    - fresher
+    - graduate
+    - entry level
+    - entry-level
+    - junior
+    - associate
+    - "engineer i"
+    - "analyst i"
+    - 0-1 year
+    - 0-2 year
+    - 0 to 1 year
+    - 0 to 2 year
+    - 2026 batch
+    - 2027 batch
+    - batch of 2026
+    - batch of 2027
+    - recent graduate
+    - no experience
+    - campus
+    - apprentice
+    - early career
+  # Reject if the minimum required experience in the description exceeds this
+  max_min_years: 1
+  # If True, jobs with NO fresher signal and NO experience mentioned are still kept
+  # (scored lower); if False they are dropped.
+  keep_unspecified_level: true
+
+alerts:
+  instant_min_score: 70     # instant Telegram alert at/above this score
+  digest_min_score: 40      # daily digest between digest_min and instant_min
+  max_instant_per_run: 15   # safety cap
+  max_age_days: 14          # ignore postings older than this (when date is known)
+
+scoring:
+  use_llm: false            # set true and add ANTHROPIC_API_KEY to enable LLM scoring
+  model: claude-sonnet-5-5
+  llm_only_if_score_between: [35, 85]   # only spend LLM calls on borderline jobs
+
+# ---------- Source settings ----------
+apify:                       # LinkedIn / Naukri / Glassdoor through Apify actors (needs APIFY_TOKEN)
+  sites: [linkedin, naukri]  # add glassdoor if you want it (costs a bit more)
+  locations: ["Pune"]        # add "Mumbai", "Maharashtra" etc. - each location multiplies the runs
+  keywords: ["data scientist", "machine learning", "data analyst", "data engineer"]
+  limit: 30                  # max jobs per run
+  max_age_hours: 24
+
+adzuna:                      # free API (ADZUNA_APP_ID / ADZUNA_APP_KEY from developer.adzuna.com)
+  locations: ["Pune", "Mumbai"]
+  queries: ["data scientist", "machine learning", "data analyst", "data engineer", "ai engineer"]
+  max_days_old: 3
+  pages: 1
+
+gmail:
+  lookback_days: 2

@@ -1,0 +1,57 @@
+[
+ {
+  "source": "greenhouse:druva",
+  "company": "Druva",
+  "title": "Data Science Intern",
+  "location": "Pune, India",
+  "url": "https://example.com/1",
+  "description": "Fresher / 0-1 years experience. Python, ML.",
+  "posted": "2026-12-17T00:35:22.527132+00:00"
+ },
+ {
+  "source": "lever:cred",
+  "company": "CRED",
+  "title": "Senior Machine Learning Engineer",
+  "location": "Bengaluru",
+  "url": "https://example.com/2",
+  "description": "5+ years experience",
+  "posted": "2026-12-16T05:23:22.527132+00:00"
+ },
+ {
+  "source": "adzuna",
+  "company": "Beta Labs",
+  "title": "Data Analyst",
+  "location": "Pune",
+  "url": "https://example.com/3",
+  "description": "SQL, Excel. 0-1 years experience. Freshers can apply",
+  "posted": "2026-12-16T05:23:22.527132+00:00"
+ },
+ {
+  "source": "email:linkedin",
+  "company": "Gamma AI",
+  "title": "AI Engineer Trainee",
+  "location": "Nagpur, Maharashtra",
+  "url": "https://example.com/4",
+  "description": "",
+  "posted": null,
+  "location_verified": true
+ },
+ {
+  "source": "apify:naukri",
+  "company": "Delta",
+  "title": "Data Engineer",
+  "location": "Remote",
+  "url": "https://example.com/5",
+  "description": "Experience: 2-4 yrs",
+  "posted": "2026-12-15T05:23:22.527132+00:00"
+ },
+ {
+  "source": "greenhouse:databricks",
+  "company": "Databricks",
+  "title": "Machine Learning Engineer Intern",
+  "location": "Pune, India",
+  "url": "https://example.com/6",
+  "description": "2027 batch. Internship.",
+  "posted": "2026-12-17T04:11:22.527132+00:00"
+ }
+]

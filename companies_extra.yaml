@@ -1,0 +1,1922 @@
+# Cleaned & merged by `python -m jobalert.companies`. API boards first, careers pages after.
+companies:
+- name: Aera Technology
+  ats: lever
+  slug: aeratechnology
+- name: Canonical
+  ats: greenhouse
+  slug: canonical
+- name: Cloudflare
+  ats: greenhouse
+  slug: cloudflare
+- name: Commvault
+  ats: greenhouse
+  slug: commvault
+- name: DeHaat
+  ats: workable
+  slug: agrevolution
+- name: Druva
+  ats: greenhouse
+  slug: druva
+- name: Entrata
+  ats: lever
+  slug: entrata
+- name: Equal Experts
+  ats: greenhouse
+  slug: equalexperts
+- name: GitLab
+  ats: greenhouse
+  slug: gitlab
+- name: Grafana Labs
+  ats: greenhouse
+  slug: grafanalabs
+- name: HighRadius
+  ats: greenhouse
+  slug: highradius
+- name: IAV
+  ats: workable
+  slug: iav-automotive-engineering
+- name: Ivalua
+  ats: greenhouse
+  slug: ivalua
+- name: Mitsubishi Electric
+  ats: workable
+  slug: mitsubishi-electric
+- name: MongoDB
+  ats: greenhouse
+  slug: mongodb
+- name: New Relic
+  ats: greenhouse
+  slug: newrelic
+- name: Observe.AI
+  ats: greenhouse
+  slug: observeai
+- name: Onit
+  ats: lever
+  slug: onit
+- name: Parallel Wireless
+  ats: lever
+  slug: parallelwireless
+- name: Paytm
+  ats: lever
+  slug: paytm
+- name: Perforce
+  ats: lever
+  slug: perforce
+- name: Phoenix Contact
+  ats: greenhouse
+  slug: phoenixcontact
+- name: Precisely
+  ats: greenhouse
+  slug: preciselyusjobs
+- name: Razorpay
+  ats: greenhouse
+  slug: razorpaysoftwareprivatelimited
+- name: Sauce Labs
+  ats: greenhouse
+  slug: saucelabs
+- name: Sigmoid
+  ats: greenhouse
+  slug: sigmoid
+- name: Sony
+  ats: greenhouse
+  slug: sonyinteractiveentertainmentglobal
+- name: Tiger Analytics
+  ats: workable
+  slug: tiger-analytics
+- name: Velotio
+  ats: workable
+  slug: velotio
+- name: WPP
+  ats: greenhouse
+  slug: map
+- name: 3i Infotech
+  ats: page
+  url: https://www.3i-infotech.com/jobs/
+- name: 3M
+  ats: page
+  url: https://careers.3m.com/en
+- name: _VOIS
+  ats: page
+  url: https://careers.vodafone.com/
+- name: AB InBev
+  ats: page
+  url: https://www.ab-inbev.com/careers
+- name: ABB
+  ats: page
+  url: https://careers.abb/global/en
+- name: Accelya
+  ats: page
+  url: https://w3.accelya.com/careers/
+- name: Accenture
+  ats: page
+  url: https://www.accenture.com/in-en/careers
+- name: ACI Worldwide
+  ats: page
+  url: https://www.aciworldwide.com/about-aci/careers
+- name: Acko
+  ats: page
+  url: https://www.acko.com/careers/
+- name: ADM
+  ats: page
+  url: https://www.adm.com/en-us/culture-and-careers/
+- name: ADP
+  ats: page
+  url: https://jobs.adp.com/en/
+- name: AECOM
+  ats: page
+  url: https://aecom.jobs/
+- name: Affine
+  ats: page
+  url: https://affine.ai/about-us/careers/
+- name: AGCO
+  ats: page
+  url: https://careers.agcocorp.com/
+- name: Agilent
+  ats: page
+  url: https://careers.agilent.com/
+- name: Agiliad
+  ats: page
+  url: https://agiliad.com/careers/
+- name: AgroStar
+  ats: page
+  url: https://corporate.agrostar.in/join-us
+- name: Akamai
+  ats: page
+  url: https://www.akamai.com/careers
+- name: AkzoNobel
+  ats: page
+  url: https://careers.akzonobel.com/gb/en
+- name: Alepo
+  ats: page
+  url: https://alepo.com/form/careers/
+- name: Alfa Laval
+  ats: page
+  url: https://www.alfalaval.com/career/
+- name: Allianz
+  ats: page
+  url: https://careers.allianz.com/global/en
+- name: Aloha Technology
+  ats: page
+  url: https://alohatechnology.com/careers.html
+- name: Alstom
+  ats: page
+  url: https://www.alstom.com/careers
+- name: Alteryx
+  ats: page
+  url: https://www.alteryx.com/about-us/careers
+- name: Altimetrik
+  ats: page
+  url: https://www.altimetrik.com/careers/
+- name: Altizon
+  ats: page
+  url: https://altizon.com/careers
+- name: Amadeus
+  ats: page
+  url: https://amadeus.com/en/careers/teams
+- name: AMD
+  ats: page
+  url: https://careers.amd.com/students/
+- name: Amdocs
+  ats: page
+  url: https://www.amdocs.com/careers/home
+- name: Ameriprise Financial
+  ats: page
+  url: https://www.ameriprise.com/careers
+- name: Amphenol
+  ats: page
+  url: https://amphenol.com/careers
+- name: Amura Marketing Technologies
+  ats: page
+  url: https://www.amuratech.com/careers/
+- name: Anchanto
+  ats: page
+  url: https://anchanto.com/careers/
+- name: Aon
+  ats: page
+  url: https://jobs.aon.com/
+- name: Apex Group
+  ats: page
+  url: https://www.apexgroup.com/careers/
+- name: Apexon
+  ats: page
+  url: https://www.apexon.com/explore-jobs/
+- name: Apollo Tyres
+  ats: page
+  url: https://corporate.apollotyres.com/careers/
+- name: AppDirect
+  ats: page
+  url: https://www.appdirect.com/careers/
+- name: Applied Systems
+  ats: page
+  url: https://www1.appliedsystems.com/en-ca/company/jobs/
+- name: Aptara
+  ats: page
+  url: https://www.aptaracorp.com/careers/
+- name: Aptiv
+  ats: page
+  url: https://ias.aptiv.com/career
+- name: Ather Energy
+  ats: page
+  url: https://careers.atherenergy.com/
+- name: AtkinsRealis
+  ats: page
+  url: https://careers.atkinsrealis.com/en
+- name: Atlas Copco
+  ats: page
+  url: https://www.jobs.atlascopcogroup.com/
+- name: Atlassian
+  ats: page
+  url: https://www.atlassian.com/company/careers
+- name: Atos
+  ats: page
+  url: https://jobs.atos.net/
+- name: Atyeti
+  ats: page
+  url: https://www.atyeti.com/en-in/careers/
+- name: Aurionpro
+  ats: page
+  url: https://www.aurionpro.com/careers/
+- name: Autoliv
+  ats: page
+  url: https://career.autoliv.com/
+- name: Avalara
+  ats: page
+  url: https://careers.avalara.com/
+- name: AVL
+  ats: page
+  url: https://jobs.avl.com/
+- name: Axtria
+  ats: page
+  url: https://www.axtria.com/axtria-careers/
+- name: B&R Industrial Automation
+  ats: page
+  url: https://careers.abb/global/en/home
+- name: Bain
+  ats: page
+  url: https://www.bain.com/careers/
+- name: Bajaj Auto
+  ats: page
+  url: https://careers.bajajauto.com/
+- name: Bajaj Finserv
+  ats: page
+  url: https://www.bajajfinserv.in/careers-finance
+- name: Baker Hughes
+  ats: page
+  url: https://careers.bakerhughes.com/global/en/home
+- name: Bank of America
+  ats: page
+  url: https://careers.bankofamerica.com/en-us
+- name: Barclays
+  ats: page
+  url: https://search.jobs.barclays/
+- name: BASF
+  ats: page
+  url: https://basf.jobs/
+- name: Baxter
+  ats: page
+  url: https://jobs.baxter.com/en
+- name: Bayer
+  ats: page
+  url: https://jobs.bayer.com/
+- name: BCG
+  ats: page
+  url: https://careers.bcg.com/global/en
+- name: BD
+  ats: page
+  url: https://jobs.bd.com/en
+- name: Beckhoff
+  ats: page
+  url: https://www.beckhoff.com/en-en/company/job-opportunities/
+- name: Bekaert
+  ats: page
+  url: https://jobs.bekaert.com/
+- name: Belden
+  ats: page
+  url: https://careers.belden.com/
+- name: Belrise Industries
+  ats: page
+  url: https://belriseindustries.com/career
+- name: Bentley Systems
+  ats: page
+  url: https://www.bentley.com/en/company/careers/
+- name: Bertrandt
+  ats: page
+  url: https://www.bertrandt.com/en/career
+- name: Bharat Forge
+  ats: page
+  url: https://www.bharatforge.com/careers/careers
+- name: BigBasket
+  ats: page
+  url: https://www.bigbasket.com/fp/web/careers/
+- name: Birlasoft
+  ats: page
+  url: https://jobs.birlasoft.com/
+- name: Black & Veatch
+  ats: page
+  url: https://careers.bv.com/
+- name: BlackRock
+  ats: page
+  url: https://careers.blackrock.com/
+- name: Blue Yonder
+  ats: page
+  url: https://careers.blueyonder.com/us/en
+- name: BMC Software
+  ats: page
+  url: https://jobs.bmc.com/Careers
+- name: BMW Group
+  ats: page
+  url: https://jobs.bmwgroup.com/
+- name: BNP Paribas
+  ats: page
+  url: https://mea.bnpparibas.com/en/careers/
+- name: Bobcat
+  ats: page
+  url: https://jobs.doosan.com/
+- name: Bonfiglioli
+  ats: page
+  url: https://careers.bonfiglioli.com/
+- name: BorgWarner
+  ats: page
+  url: https://www.borgwarner.com/careers
+- name: Bosch
+  ats: page
+  url: https://jobs.bosch.com/en
+- name: Boston Scientific
+  ats: page
+  url: https://jobs.bostonscientific.com/
+- name: Brainvire
+  ats: page
+  url: https://www.brainvire.com/careers/
+- name: Brillio
+  ats: page
+  url: https://careers.brillio.com/
+- name: Broadcom
+  ats: page
+  url: https://www.broadcom.com/company/careers
+- name: Brose
+  ats: page
+  url: https://www.brose.com/career
+- name: BrowserStack
+  ats: page
+  url: https://www.browserstack.com/careers
+- name: BT Group
+  ats: page
+  url: https://jobs.bt.com/
+- name: Bunge
+  ats: page
+  url: https://jobs.bunge.com/
+- name: Bynry
+  ats: page
+  url: https://www.bynry.com/careers
+- name: Calsoft
+  ats: page
+  url: https://www.calsoftinc.com/career
+- name: Capgemini
+  ats: page
+  url: https://jobs.capgemini.com/
+- name: Carrier
+  ats: page
+  url: https://jobs.carrier.com/en
+- name: Cashfree Payments
+  ats: page
+  url: https://www.cashfree.com/careers/
+- name: Caterpillar
+  ats: page
+  url: https://careers.caterpillar.com/en/
+- name: CCTech
+  ats: page
+  url: https://www.cctech.co.in/careers
+- name: CEAT
+  ats: page
+  url: https://www.ceat.com/career-landing.html
+- name: Celebal Technologies
+  ats: page
+  url: https://celebaltech.com/careers
+- name: Cerence
+  ats: page
+  url: https://www.cerence.com/about/careers
+- name: CGI
+  ats: page
+  url: https://www.cgi.com/en/careers
+- name: ChargeZone
+  ats: page
+  url: https://www.chargezone.co.in/career
+- name: Cigniti
+  ats: page
+  url: https://careers.coforge.com/coforge/
+- name: Cisco
+  ats: page
+  url: https://careers.cisco.com/global/en
+- name: Citi
+  ats: page
+  url: https://jobs.citi.com/
+- name: CitiusTech
+  ats: page
+  url: https://www.citiustech.com/careers
+- name: Clarion Technologies
+  ats: page
+  url: https://www.clariontech.com/careers
+- name: Clarivate
+  ats: page
+  url: https://careers.clarivate.com/
+- name: Clear
+  ats: page
+  url: https://www.clear.in/s/careers
+- name: CleverTap
+  ats: page
+  url: https://clevertap.com/careers/
+- name: Cloud Software Group
+  ats: page
+  url: https://careers.cloud.com/jobs/search
+- name: Cloud4C
+  ats: page
+  url: https://www.cloud4c.com/careers
+- name: Cloudera
+  ats: page
+  url: https://br.cloudera.com/careers.html
+- name: CloudThat
+  ats: page
+  url: https://www.cloudthat.com/careers/
+- name: CNH
+  ats: page
+  url: https://join.cnh.com/content/early-careers/?locale=en_US
+- name: Cockroach Labs
+  ats: page
+  url: https://www.cockroachlabs.com/careers/
+- name: Coditas
+  ats: page
+  url: https://coditas.com/careers
+- name: Coforge
+  ats: page
+  url: https://careers.coforge.com/coforge/
+- name: Cognizant
+  ats: page
+  url: https://careers.cognizant.com/us-en/
+- name: Cohesity
+  ats: page
+  url: https://careers.cohesity.com/
+- name: Comscore
+  ats: page
+  url: https://www.comscore.com/about/careers
+- name: Comviva
+  ats: page
+  url: https://www.comviva.com/careers/
+- name: Concentrix
+  ats: page
+  url: https://jobs.concentrix.com/
+- name: Continental
+  ats: page
+  url: https://jobs.continental.com/en/
+- name: Corteva
+  ats: page
+  url: https://careers.corteva.com/
+- name: Coupa
+  ats: page
+  url: https://careers.coupa.com/en/
+- name: Course5 Intelligence
+  ats: page
+  url: https://www.c5i.ai/careers/
+- name: Credit Agricole
+  ats: page
+  url: https://groupecreditagricole.jobs/en/
+- name: CRIF
+  ats: page
+  url: https://careers.crif.com/
+- name: Cropin
+  ats: page
+  url: https://www.cropin.com/career/
+- name: CrowdStrike
+  ats: page
+  url: https://www.crowdstrike.com/en-us/careers/
+- name: Cummins
+  ats: page
+  url: https://cummins.jobs/
+- name: Cybage
+  ats: page
+  url: https://www.cybage.com/careers/open-positions
+- name: Cyient
+  ats: page
+  url: https://www.cyient.com/careers
+- name: Cytel
+  ats: page
+  url: https://cytel.com/careers/
+- name: Cytiva
+  ats: page
+  url: https://careers.cytivalifesciences.com/
+- name: Dana
+  ats: page
+  url: https://jobs.dana.com/
+- name: Danaher
+  ats: page
+  url: https://jobs.danaher.com/global/en
+- name: Danfoss
+  ats: page
+  url: https://jobs.danfoss.com/
+- name: Darwinbox
+  ats: page
+  url: https://darwinbox.com/careers
+- name: Dassault Systemes
+  ats: page
+  url: https://www.3ds.com/careers
+- name: Data Dynamics
+  ats: page
+  url: https://www.datadynamicsinc.com/careers/
+- name: Databricks
+  ats: page
+  url: https://www.databricks.com/company/careers
+- name: Datadog
+  ats: page
+  url: https://careers.datadoghq.com/
+- name: Datamatics
+  ats: page
+  url: https://www.datamatics.com/human-resources/job-openings
+- name: DataToBiz
+  ats: page
+  url: https://careers.datatobiz.com/
+- name: Decentro
+  ats: page
+  url: https://decentro.tech/careers
+- name: DeepTek
+  ats: page
+  url: https://www.deeptek.ai/careers
+- name: Delhivery
+  ats: page
+  url: https://www.delhivery.com/careers
+- name: Dell Technologies
+  ats: page
+  url: https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/pages/career-restart/?mode=location
+- name: Deloitte
+  ats: page
+  url: https://apply.deloitte.com/en_US/careers
+- name: Dematic
+  ats: page
+  url: https://www.dematic.com/en-au/about/careers/
+- name: Detect Technologies
+  ats: page
+  url: https://detecttechnologies.com/careers
+- name: Deutsche Bank
+  ats: page
+  url: https://careers.db.com/
+- name: DHL
+  ats: page
+  url: https://careers.dhl.com/global/en
+- name: Dhoot Transmission
+  ats: page
+  url: https://www.dhoottransmission.com/careers
+- name: Diageo
+  ats: page
+  url: https://www.diageo.com/en/careers
+- name: Digit Insurance
+  ats: page
+  url: https://www.godigit.com/careers
+- name: Donaldson
+  ats: page
+  url: https://www.donaldson.com/en/company/careers/
+- name: Doosan
+  ats: page
+  url: https://jobs.doosan.com/
+- name: Dow
+  ats: page
+  url: https://jobs.dow.com/
+- name: DP World
+  ats: page
+  url: https://www.dpworld.com/en/careers
+- name: dSPACE
+  ats: page
+  url: https://www.dspace.com/en/inc/home/career.cfm
+- name: Duck Creek Technologies
+  ats: page
+  url: https://www.duckcreek.com/careers/
+- name: Duroshox
+  ats: page
+  url: https://duroshox.com/duroshox-careers/
+- name: DXC Technology
+  ats: page
+  url: https://careers.dxc.com/
+- name: Dynatrace
+  ats: page
+  url: https://www.dynatrace.com/careers/
+- name: e-Zest
+  ats: page
+  url: https://www.e-zest.com/jobs
+- name: e2open
+  ats: page
+  url: https://www.e2open.com/jobs
+- name: Eaton
+  ats: page
+  url: https://www.eaton.com/in/en-us/company/careers.html
+- name: Ecozen
+  ats: page
+  url: https://www.ecozensolutions.com/careers
+- name: EDAG
+  ats: page
+  url: https://careers.edag.com/?locale=en_US
+- name: eInfochips
+  ats: page
+  url: https://einfochips.com/careers/
+- name: Elastic
+  ats: page
+  url: https://www.elastic.co/careers
+- name: ElectroMech
+  ats: page
+  url: https://www.emech.com/in/career
+- name: Electronic Arts
+  ats: page
+  url: https://www.ea.com/careers
+- name: Elsevier
+  ats: page
+  url: https://www.elsevier.com/about/careers
+- name: Endava
+  ats: page
+  url: https://www.endava.com/careers
+- name: Ensono
+  ats: page
+  url: https://www.ensono.com/company/careers/
+- name: Enzigma
+  ats: page
+  url: https://www.enzigma.com/careers/
+- name: EPAM
+  ats: page
+  url: https://careers.epam.com/en/jobs
+- name: Equifax
+  ats: page
+  url: https://careers.equifax.com/en/
+- name: ETAS
+  ats: page
+  url: https://jobs.bosch.com/en?pages=1&country=in&division=ETAS
+- name: Eviden
+  ats: page
+  url: https://jobs.atos.net/
+- name: EXL
+  ats: page
+  url: https://www.exlservice.com/careers
+- name: Experian
+  ats: page
+  url: https://jobs.experian.com/jobs
+- name: Expleo
+  ats: page
+  url: https://careers.expleo.com/en/
+- name: Exponent Energy
+  ats: page
+  url: https://www.exponent.energy/careers
+- name: EY
+  ats: page
+  url: https://careers.ey.com/
+- name: F5
+  ats: page
+  url: https://www.f5.com/company/careers
+- name: Faclon Labs
+  ats: page
+  url: https://www.faclon.com/careers
+- name: FactSet
+  ats: page
+  url: https://www.factset.com/careers
+- name: FarEye
+  ats: page
+  url: https://fareye.com/about/careers
+- name: Fasal
+  ats: page
+  url: https://jobs.fasal.co/jobs/Careers
+- name: FedEx
+  ats: page
+  url: https://careers.fedex.com/
+- name: Festo
+  ats: page
+  url: https://jobs.festo.com/
+- name: FEV
+  ats: page
+  url: https://www.fev.com/en/jobs/
+- name: Fibe
+  ats: page
+  url: https://www.fibe.in/careers/
+- name: Fidel Softech
+  ats: page
+  url: https://www.fideljobs.site/career-at-fidel/
+- name: Fidelity International
+  ats: page
+  url: https://careers.fidelityinternational.com/
+- name: Fidelity Investments
+  ats: page
+  url: https://jobs.fidelity.com/en/
+- name: Finastra
+  ats: page
+  url: https://www.finastra.com/careers/ai
+- name: FirstCry
+  ats: page
+  url: https://www.firstcry.com/careers
+- name: FIS
+  ats: page
+  url: https://www.fisglobal.com/careers
+- name: Fiserv
+  ats: page
+  url: https://careers.fiserv.com/us/en
+- name: Flash Electronics
+  ats: page
+  url: http://www.flashgroup.in/careers
+- name: Flex
+  ats: page
+  url: https://flex.com/careers
+- name: Fluor
+  ats: page
+  url: https://www.fluor.com/careers
+- name: Ford
+  ats: page
+  url: https://www.careers.ford.com/en
+- name: FORVIA
+  ats: page
+  url: https://www.forvia.com/en/careers
+- name: Franklin Templeton
+  ats: page
+  url: https://careers.franklintempleton.com/jobs
+- name: Frappe Technologies
+  ats: page
+  url: https://frappe.io/careers
+- name: Freshworks
+  ats: page
+  url: https://www.freshworks.com/company/careers/
+- name: Fujitsu
+  ats: page
+  url: https://www.jobs.global.fujitsu.com/
+- name: Futurism Technologies
+  ats: page
+  url: https://www.futurismtechnologies.com/careers/
+- name: Fynd
+  ats: page
+  url: https://www.fynd.com/careers
+- name: Gabriel India
+  ats: page
+  url: https://www.anandgroupindia.com/careers-at-anand/
+- name: Garrett Motion
+  ats: page
+  url: https://www.garrettmotion.com/careers/
+- name: Gates
+  ats: page
+  url: https://careers.gates.com/
+- name: GE Aerospace
+  ats: page
+  url: https://careers.geaerospace.com/global/en
+- name: GE HealthCare
+  ats: page
+  url: https://careers.gehealthcare.com/global/en
+- name: GE Vernova
+  ats: page
+  url: https://careers.gevernova.com/
+- name: General Mills
+  ats: page
+  url: https://www.careers.generalmills.com/
+- name: General Motors
+  ats: page
+  url: https://search-careers.gm.com/en/jobs/
+- name: Genpact
+  ats: page
+  url: https://www.genpact.com/careers
+- name: GEP
+  ats: page
+  url: https://www.gep.com/careers
+- name: Gestamp
+  ats: page
+  url: https://jobs.gestamp.com/
+- name: GKN Automotive
+  ats: page
+  url: https://careers.dauch.com/en
+- name: GlobalLogic
+  ats: page
+  url: https://www.globallogic.com/careers/
+- name: Globant
+  ats: page
+  url: https://career.globant.com/
+- name: Gong
+  ats: page
+  url: https://www.gong.io/careers
+- name: Google
+  ats: page
+  url: https://jobs.google.com/about/
+- name: greytHR
+  ats: page
+  url: https://www.greythr.com/recruitment/
+- name: Groww
+  ats: page
+  url: https://groww.in/careers
+- name: Grundfos
+  ats: page
+  url: https://jobs.grundfos.com/
+- name: GSK
+  ats: page
+  url: https://jobs.gsk.com/in/en
+- name: Haber
+  ats: page
+  url: https://haberwater.com/join-us
+- name: Haier
+  ats: page
+  url: https://www.haier.com/careers/
+- name: Halliburton
+  ats: page
+  url: https://jobs.halliburton.com/
+- name: Happiest Minds
+  ats: page
+  url: https://jobs.happiestminds.com/happiestminds/
+- name: Haptik
+  ats: page
+  url: https://www.haptik.ai/careers
+- name: HCLTech
+  ats: page
+  url: https://careers.hcltech.com/
+- name: HealthEdge
+  ats: page
+  url: https://careers.healthedge.com/
+- name: Hella
+  ats: page
+  url: https://www.hella.com/en/Career-230/
+- name: Hexagon
+  ats: page
+  url: https://careers.hexagon.com/
+- name: HFCL
+  ats: page
+  url: https://www.hfcl.com/company/careers
+- name: Hidden Brains
+  ats: page
+  url: https://www.hiddenbrains.com/careers.html
+- name: Hitachi
+  ats: page
+  url: https://careers.hitachi.com/
+- name: Hitachi Energy
+  ats: page
+  url: https://www.hitachienergy.com/careers
+- name: Hitachi Vantara
+  ats: page
+  url: https://www.hitachivantara.com/en-us/company/careers
+- name: Honeywell
+  ats: page
+  url: https://www.honeywell.com/in/en/careers
+- name: HORIBA
+  ats: page
+  url: https://in.horiba.com/career
+- name: HP
+  ats: page
+  url: https://jobs.hp.com/
+- name: HPE
+  ats: page
+  url: https://careers.hpe.com/us/en
+- name: HSBC
+  ats: page
+  url: https://www.hsbc.com/careers
+- name: Hurix Digital
+  ats: page
+  url: https://www.hurix.com/career/
+- name: IBM
+  ats: page
+  url: https://www.ibm.com/careers
+- name: Icertis
+  ats: page
+  url: https://www.icertis.com/company/careers
+- name: ICON
+  ats: page
+  url: https://careers.iconplc.com/
+- name: Ideas to Impacts
+  ats: page
+  url: https://enterprise.ideastoimpacts.com/career/
+- name: IDfy
+  ats: page
+  url: https://www.idfy.com/careers/
+- name: ifm
+  ats: page
+  url: https://jobs.ifm.com/
+- name: Igus
+  ats: page
+  url: https://www.igus.com/company/careers
+- name: IKF
+  ats: page
+  url: https://www.ikf.co.in/careers/
+- name: Incedo
+  ats: page
+  url: https://www.incedoinc.com/careers/
+- name: Indegene
+  ats: page
+  url: https://careers.indegene.com/
+- name: Infopro Learning
+  ats: page
+  url: https://www.infoprolearning.com/careers/
+- name: Infosys
+  ats: page
+  url: https://www.infosys.com/careers/
+- name: Innofied
+  ats: page
+  url: https://www.innofied.com/career/
+- name: Inspira Enterprise
+  ats: page
+  url: https://inspiraenterprise.com/careers
+- name: Intangles
+  ats: page
+  url: https://www.intangles.ai/careers/
+- name: Intellect Design Arena
+  ats: page
+  url: https://intellectdesign.com/careers/
+- name: Invesco
+  ats: page
+  url: https://careers.invesco.com/
+- name: Ipsos
+  ats: page
+  url: https://www.ipsos.com/en/careers
+- name: Jabil
+  ats: page
+  url: https://careers.jabil.com/
+- name: JAGGAER
+  ats: page
+  url: https://www.jaggaer.com/careers
+- name: JCB
+  ats: page
+  url: https://careers.jcb.com/
+- name: JetSynthesys
+  ats: page
+  url: https://jobs.jetsynthesys.com/
+- name: Jio
+  ats: page
+  url: https://careers.jio.com/
+- name: John Deere
+  ats: page
+  url: https://jobs.deere.com/
+- name: Johnson Controls
+  ats: page
+  url: https://jobs.johnsoncontrols.com/
+- name: Josh Software
+  ats: page
+  url: https://joshsoftware.app.param.ai/jobs/
+- name: Joyson Safety Systems
+  ats: page
+  url: https://careers.joysonsafety.com/
+- name: JPMorgan Chase
+  ats: page
+  url: https://www.jpmorganchase.com/careers
+- name: Kaleris
+  ats: page
+  url: https://kaleris.com/company/careers/
+- name: Kalyani Technoforge
+  ats: page
+  url: https://www.kalyanitechnoforge.com/career/
+- name: Kantar
+  ats: page
+  url: https://careers.kantar.com/
+- name: Kazam
+  ats: page
+  url: https://kazam.energy/careers
+- name: Keka
+  ats: page
+  url: https://www.keka.com/careers
+- name: Kellanova
+  ats: page
+  url: https://jobs.kellanova.com/
+- name: Keyence
+  ats: page
+  url: https://careers.keyence.com/
+- name: Keywords Studios
+  ats: page
+  url: https://www.keywordsstudios.com/en/careers/
+- name: Kinaxis
+  ats: page
+  url: https://join.kinaxis.com/jobs
+- name: Kinetic Engineering
+  ats: page
+  url: https://kineticindia.com/careers/
+- name: Kirloskar Oil Engines
+  ats: page
+  url: https://www.kirloskaroilengines.com/careers
+- name: Kissht
+  ats: page
+  url: https://www.kissht.com/career
+- name: Knorr-Bremse
+  ats: page
+  url: https://careers.knorr-bremse.com/
+- name: Kone
+  ats: page
+  url: https://www.kone.com/global/en/careers.html
+- name: Konecranes
+  ats: page
+  url: https://liftyourcareer.konecranes.com/the-job/
+- name: Kore.ai
+  ats: page
+  url: https://kore.ai/careers
+- name: KPIT Technologies
+  ats: page
+  url: https://www.kpit.com/job-listing/
+- name: KPMG
+  ats: page
+  url: https://kpmg.com/in/en/careers.html
+- name: KreditBee
+  ats: page
+  url: https://www.kreditbee.in/careers/nurture
+- name: KSB
+  ats: page
+  url: https://www.ksb.com/en-global/careers
+- name: Ksolves
+  ats: page
+  url: https://www.ksolves.com/careers
+- name: Kyndryl
+  ats: page
+  url: https://www.kyndryl.com/in/en/careers
+- name: L&T Technology Services
+  ats: page
+  url: https://jobs.ltts.com/
+- name: Labcorp
+  ats: page
+  url: https://careers.labcorp.com/
+- name: LatentView Analytics
+  ats: page
+  url: https://www.latentview.com/career/
+- name: LeadSquared
+  ats: page
+  url: https://www.leadsquared.com/careers/
+- name: Lear
+  ats: page
+  url: https://jobs.lear.com/
+- name: Lendingkart
+  ats: page
+  url: https://www.lendingkart.com/job
+- name: Lenze
+  ats: page
+  url: https://www.lenze.com/en-de/company/careers
+- name: LG Electronics
+  ats: page
+  url: https://recruit.lg.com/
+- name: Liebherr
+  ats: page
+  url: https://careers.liebherr.com/
+- name: Lloyds Banking Group
+  ats: page
+  url: https://www.lloydsbankinggroup.com/careers.html
+- name: Locus
+  ats: page
+  url: https://locus.sh/careers/
+- name: LogiNext
+  ats: page
+  url: https://loginext.hire.trakstar.com/
+- name: LSEG
+  ats: page
+  url: https://www.lseg.com/en/careers
+- name: Lumax
+  ats: page
+  url: https://www.lumaxworld.in/work-with-us.html
+- name: Luxoft
+  ats: page
+  url: https://career.luxoft.com/
+- name: M2P Fintech
+  ats: page
+  url: https://careers.m2pfintech.com/
+- name: Mad Street Den
+  ats: page
+  url: https://madstreetden.com/careers/
+- name: Maersk
+  ats: page
+  url: https://www.maersk.com/careers
+- name: Magna
+  ats: page
+  url: https://www.magna.com/careers
+- name: Mahindra & Mahindra
+  ats: page
+  url: https://www.mahindra.com/career
+- name: MAHLE
+  ats: page
+  url: https://careers.mahle.com/
+- name: Majesco
+  ats: page
+  url: https://www.majesco.com/why-majesco/careers/
+- name: Manhattan Associates
+  ats: page
+  url: https://www.manh.com/about-us/careers
+- name: Marelli
+  ats: page
+  url: https://jobs.marelli.com/
+- name: Mars
+  ats: page
+  url: https://careers.mars.com/in/en
+- name: Mastek
+  ats: page
+  url: https://careers.mastek.com/
+- name: Mastercard
+  ats: page
+  url: https://careers.mastercard.com/us/en
+- name: Mavenir
+  ats: page
+  url: https://www.mavenir.com/about/careers/
+- name: McKinsey
+  ats: page
+  url: https://www.mckinsey.com/careers/home
+- name: Mediaocean
+  ats: page
+  url: https://careers.mediaocean.com/
+- name: Medtronic
+  ats: page
+  url: https://www.medtronic.com/en-ie/our-company/careers.html
+- name: Meesho
+  ats: page
+  url: https://www.meesho.io/jobs
+- name: Mercedes-Benz Research and Development India
+  ats: page
+  url: https://group.mercedes-benz.com/careers/
+- name: Merkle
+  ats: page
+  url: https://www.merkle.com/en/careers.html
+- name: MetLife
+  ats: page
+  url: https://www.metlife.com/investments/en-us/about-us/careers/
+- name: Michelin
+  ats: page
+  url: https://jobs.apac.michelin.com/
+- name: Microsoft
+  ats: page
+  url: https://www.microsoft.com/en-us/research/careers/
+- name: Minda Corporation
+  ats: page
+  url: https://sparkminda.com/career
+- name: Mindbowser
+  ats: page
+  url: https://www.mindbowser.com/careers/
+- name: Minfy
+  ats: page
+  url: https://minfytech.com/careers
+- name: Mobisoft Infotech
+  ats: page
+  url: https://mobisoftinfotech.com/jobs-at-mobisoft
+- name: MoEngage
+  ats: page
+  url: https://careers.kula.ai/moengage
+- name: Molex
+  ats: page
+  url: https://www.molex.com/en-us/about/careers
+- name: Mondelez
+  ats: page
+  url: https://www.mondelezinternational.com/careers/
+- name: Moody's
+  ats: page
+  url: https://careers.moodys.com/en
+- name: MosChip
+  ats: page
+  url: https://moschip.com/careers/
+- name: Mphasis
+  ats: page
+  url: https://careers.mphasis.com/home.html
+- name: Mplussoft
+  ats: page
+  url: https://www.mplussoft.com/career
+- name: MRI Software
+  ats: page
+  url: https://www.mrisoftware.com/about/careers/
+- name: MSCI
+  ats: page
+  url: https://careers.msci.com/
+- name: Mu Sigma
+  ats: page
+  url: https://www.mu-sigma.com/career/
+- name: Multiversity
+  ats: page
+  url: https://www.multiversity.co.in/career/
+- name: Munich Re
+  ats: page
+  url: https://hire.munichre.com/
+- name: Nagarro
+  ats: page
+  url: https://www.nagarro.com/en/careers
+- name: National Instruments
+  ats: page
+  url: https://www.emerson.com/en/corporate/careers
+- name: NatWest Group
+  ats: page
+  url: https://www.natwestgroup.com/careers-at-natwest-group.html
+- name: Navi
+  ats: page
+  url: https://navi.com/careers
+- name: Neilsoft
+  ats: page
+  url: https://neilsoft.com/careers
+- name: Nelito Systems
+  ats: page
+  url: https://www.nelito.com/careers.html
+- name: Nestle
+  ats: page
+  url: https://www.nestle.com/jobs
+- name: NetApp
+  ats: page
+  url: https://careers.netapp.com/
+- name: Newgen Software
+  ats: page
+  url: https://newgensoft.com/company/careers/
+- name: NewVision Software
+  ats: page
+  url: https://newvision-software.com/careers/
+- name: NICE
+  ats: page
+  url: https://www.nice.com/careers
+- name: Nice Software Solutions
+  ats: page
+  url: https://www.nicesoftwaresolutions.com/careers/
+- name: NielsenIQ
+  ats: page
+  url: https://nielseniq.com/global/en/jobs/
+- name: NimbleWork
+  ats: page
+  url: https://www.nimblework.com/careers/
+- name: Ninjacart
+  ats: page
+  url: https://ninjacart.com/careers/
+- name: Niramai
+  ats: page
+  url: https://niramai.com/jobs/
+- name: Nitor Infotech
+  ats: page
+  url: https://nitorinfotech.com/careers/
+- name: Noccarc
+  ats: page
+  url: https://www.noccarc.com/careers
+- name: Nokia
+  ats: page
+  url: https://www.nokia.com/careers/
+- name: Nord Drivesystems
+  ats: page
+  url: https://jobs.nord.com/en/jobs
+- name: Novartis
+  ats: page
+  url: https://www.novartis.com/careers
+- name: NSK
+  ats: page
+  url: https://www.nsk.com/am-en/career/
+- name: NTT DATA
+  ats: page
+  url: https://careers.nttdata.com/global/en
+- name: Nutanix
+  ats: page
+  url: https://careers.nutanix.com/en/
+- name: o9 Solutions
+  ats: page
+  url: https://o9solutions.com/careers
+- name: Ola Electric
+  ats: page
+  url: https://www.olaelectric.com/careers
+- name: Omron
+  ats: page
+  url: https://careers.omron.com/
+- name: OneCard
+  ats: page
+  url: https://getonecard.app/careers/
+- name: OpenText
+  ats: page
+  url: https://careers.opentext.com/us/en
+- name: Optimum Data Analytics
+  ats: page
+  url: https://optimumdataanalytics.com/careers/
+- name: Opus Technologies
+  ats: page
+  url: https://opustechglobal.com/career
+- name: Oracle
+  ats: page
+  url: https://www.oracle.com/careers/
+- name: Orange Business
+  ats: page
+  url: https://jobs.digital.orange-business.com/
+- name: Otis
+  ats: page
+  url: https://www.otis.com/en/id/careers
+- name: Palo Alto Networks
+  ats: page
+  url: https://jobs.paloaltonetworks.com/en
+- name: Panasonic
+  ats: page
+  url: https://lsin.panasonic.com/career
+- name: Parexel
+  ats: page
+  url: https://jobs.parexel.com/en
+- name: Parker Hannifin
+  ats: page
+  url: https://www.parker.com/in/en/careers.html
+- name: PayPal
+  ats: page
+  url: https://careers.pypl.com/home/
+- name: PeopleStrong
+  ats: page
+  url: https://www.peoplestrong.com/career-and-skills/
+- name: PepsiCo
+  ats: page
+  url: https://www.pepsico.com/en/careers
+- name: Persistent Systems
+  ats: page
+  url: https://careers.persistent.com/
+- name: PhonePe
+  ats: page
+  url: https://www.phonepe.com/careers/
+- name: Pine Labs
+  ats: page
+  url: https://www.pinelabs.com/careers
+- name: Policybazaar
+  ats: page
+  url: https://www.policybazaar.com/careers/
+- name: Postman
+  ats: page
+  url: https://www.postman.com/company/careers/
+- name: PPG
+  ats: page
+  url: https://careers.ppg.com/us/en
+- name: Praj Industries
+  ats: page
+  url: https://www.praj.net/careers/
+- name: Pratiti Technologies
+  ats: page
+  url: https://pratititech.com/jobs/
+- name: Precision Camshafts
+  ats: page
+  url: https://pclindia.in/jobs/
+- name: Pricol
+  ats: page
+  url: https://pricol.com/Careers/
+- name: Principal Financial Group
+  ats: page
+  url: https://careers.principal.com/in
+- name: Progress Software
+  ats: page
+  url: https://www.progress.com/company/careers
+- name: Prometteur Solutions
+  ats: page
+  url: https://prometteursolutions.com/career
+- name: ProtoTech Solutions
+  ats: page
+  url: https://prototechsolutions.com/careers
+- name: PTC
+  ats: page
+  url: https://www.ptc.com/en/careers
+- name: Publicis Groupe
+  ats: page
+  url: https://careers.publicisgroupe.com/jobs
+- name: Publicis Sapient
+  ats: page
+  url: https://careers.publicissapient.com/
+- name: Pune Techtrol
+  ats: page
+  url: https://www.punetechtrol.com/jobs
+- name: PwC
+  ats: page
+  url: https://www.pwc.com/gx/en/careers.html
+- name: Qlik
+  ats: page
+  url: https://www.qlik.com/us/careers
+- name: Qualcomm
+  ats: page
+  url: https://www.qualcomm.com/company/careers
+- name: Qualys
+  ats: page
+  url: https://www.qualys.com/careers
+- name: Quantiphi
+  ats: page
+  url: https://quantiphi.com/careers/
+- name: Quest Global
+  ats: page
+  url: https://careers.quest-global.com/global/en
+- name: Quick Heal
+  ats: page
+  url: https://us.quickheal.com/jobs-careers-at-quick-heal
+- name: Qure.ai
+  ats: page
+  url: https://jobs.qure.ai/
+- name: R Systems
+  ats: page
+  url: https://careers.rsystems.com/rsystems/
+- name: Radisys
+  ats: page
+  url: https://www.radisys.com/careers
+- name: Radixweb
+  ats: page
+  url: https://radixweb.com/careers
+- name: Ramco Systems
+  ats: page
+  url: https://www.ramco.com/careers
+- name: Rapid7
+  ats: page
+  url: https://careers.rapid7.com/
+- name: RealPage
+  ats: page
+  url: https://join.realpage.com/jobs
+- name: Red Hat
+  ats: page
+  url: https://www.redhat.com/en/jobs
+- name: Redis
+  ats: page
+  url: https://redis.io/company/careers/
+- name: Reliance Industries
+  ats: page
+  url: https://careers.ril.com/
+- name: Renault Nissan Technology
+  ats: page
+  url: https://www.renaultgroup.com/en/careers/
+- name: Rexroth
+  ats: page
+  url: https://www.boschrexroth.com/en/dc/jobs-and-career/
+- name: Ricardo
+  ats: page
+  url: https://www.ricardo.com/careers
+- name: Rishabh Software
+  ats: page
+  url: https://www.rishabhsoft.com/careers
+- name: Roche
+  ats: page
+  url: https://careers.roche.com/global/en
+- name: Rocket Software
+  ats: page
+  url: https://www.rocketsoftware.com/en-us/careers
+- name: Rockwell Automation
+  ats: page
+  url: https://www.rockwellautomation.com/en-in/careers.html
+- name: Rohde & Schwarz
+  ats: page
+  url: https://jobs.rohde-schwarz.com/en_US/careers
+- name: rtCamp
+  ats: page
+  url: https://erp.rtcamp.com/careers
+- name: Rubrik
+  ats: page
+  url: https://www.rubrik.com/company/careers
+- name: S&P Global
+  ats: page
+  url: https://careers.spglobal.com/jobs
+- name: Saama
+  ats: page
+  url: https://www.saama.com/about/company/careers/
+- name: Sabre
+  ats: page
+  url: https://www.sabre.com/careers/
+- name: SailPoint
+  ats: page
+  url: https://www.sailpoint.com/company/careers
+- name: Samsung
+  ats: page
+  url: https://sra.samsung.com/careers/
+- name: Sandhar Technologies
+  ats: page
+  url: https://sandhargroup.com/careers
+- name: Sandvik
+  ats: page
+  url: https://www.home.sandvik/en/careers/
+- name: Sankey Solutions
+  ats: page
+  url: https://sankeysolutions.com/careers/
+- name: Sanmina
+  ats: page
+  url: https://www.sanmina.com/careers/
+- name: Sanofi
+  ats: page
+  url: https://jobs.sanofi.com/en
+- name: Sany India
+  ats: page
+  url: https://www.sany.in/jobs/
+- name: SAP
+  ats: page
+  url: https://careers.sap.com/
+- name: Sarvam AI
+  ats: page
+  url: https://www.sarvam.ai/careers
+- name: Sasken
+  ats: page
+  url: https://www.sasken.com/careers
+- name: Saviant Consulting
+  ats: page
+  url: https://www.saviantconsulting.com/careers.aspx
+- name: Schaeffler
+  ats: page
+  url: https://jobs.schaeffler.com/
+- name: Schaeffler India
+  ats: page
+  url: https://www.schaeffler.co.in/en/careers/
+- name: Schindler
+  ats: page
+  url: https://www.schindler.com/en/careers.html
+- name: Schneider Electric
+  ats: page
+  url: https://careers.se.com/jobs
+- name: Schroders
+  ats: page
+  url: https://www.schroders.com/en/global/individual/careers/
+- name: Seagate
+  ats: page
+  url: https://www.seagate.com/careers/
+- name: Searce
+  ats: page
+  url: https://www.searce.com/join-us
+- name: Securonix
+  ats: page
+  url: https://www.securonix.com/company/careers
+- name: Serrala
+  ats: page
+  url: https://careers.serrala.com/
+- name: ServiceNow
+  ats: page
+  url: https://careers.servicenow.com/
+- name: Setu
+  ats: page
+  url: https://setu.co/careers
+- name: Shiprocket
+  ats: page
+  url: https://careers.shiprocket.in/
+- name: Sibros
+  ats: page
+  url: https://sibros.tech/jobs
+- name: SICK
+  ats: page
+  url: https://jobs.sick.com/usa
+- name: Siemens
+  ats: page
+  url: https://jobs.sw.siemens.com/
+- name: Siemens Healthineers
+  ats: page
+  url: https://www.siemens-healthineers.com/careers
+- name: Signzy
+  ats: page
+  url: https://www.signzy.com/careers
+- name: Sika
+  ats: page
+  url: https://ind.sika.com/en/career.html
+- name: Simform
+  ats: page
+  url: https://www.simform.com/careers
+- name: SKF
+  ats: page
+  url: https://career.skf.com/
+- name: Skoda Auto Volkswagen India
+  ats: page
+  url: https://skoda-vw.co.in/careers/
+- name: SLB
+  ats: page
+  url: https://careers.slb.com/
+- name: SmartBear
+  ats: page
+  url: https://smartbear.com/company/careers/
+- name: SMC
+  ats: page
+  url: https://www.smcworld.com/about_us/career/en-hk/index.html
+- name: Snowflake
+  ats: page
+  url: https://careers.snowflake.com/us/en
+- name: SocialChamps
+  ats: page
+  url: https://socialchamps.com/careers/
+- name: Societe Generale
+  ats: page
+  url: https://careers.societegenerale.com/
+- name: Softdel
+  ats: page
+  url: https://www.softdel.com/careers/
+- name: Softeq
+  ats: page
+  url: https://www.softeq.com/careers
+- name: Sonata Software
+  ats: page
+  url: https://www.sonata-software.com/careers
+- name: SPEC India
+  ats: page
+  url: https://spec-india.com/about/career
+- name: Splunk
+  ats: page
+  url: https://careers.cisco.com/global/en/splunk
+- name: Springer Nature
+  ats: page
+  url: https://group.springernature.com/gp/group/careers
+- name: SRV Media
+  ats: page
+  url: https://srvmedia.zohorecruit.in/jobs/Careers
+- name: SS&C Technologies
+  ats: page
+  url: https://www.ssctech.com/careers/why-ssc
+- name: Standard Chartered
+  ats: page
+  url: https://www.sc.com/us/careers/
+- name: State Street
+  ats: page
+  url: https://careers.statestreet.com/india
+- name: Stellantis
+  ats: page
+  url: https://careers.stellantis.com/
+- name: Stryker
+  ats: page
+  url: https://careers.stryker.com/
+- name: Subex
+  ats: page
+  url: https://www.subex.com/careers/
+- name: Sulzer
+  ats: page
+  url: https://www.sulzer.com/en/about-us/careers
+- name: Suma Soft
+  ats: page
+  url: https://www.sumasoft.com/careers/
+- name: SUN Mobility
+  ats: page
+  url: https://sunmobility.com/career/
+- name: Sundram Fasteners
+  ats: page
+  url: https://sundram.com/career.php
+- name: Sungrow
+  ats: page
+  url: https://www.sungrowpower.com/en/about/career
+- name: SuperGaming
+  ats: page
+  url: https://www.supergaming.com/careers
+- name: Suprajit Engineering
+  ats: page
+  url: https://suprajit.com/career/
+- name: SUSE
+  ats: page
+  url: https://www.suse.com/careers/
+- name: Sutherland
+  ats: page
+  url: https://www.jobs.sutherlandglobal.com/
+- name: Suzlon
+  ats: page
+  url: https://www.suzlon.com/careers/
+- name: Swiss Re
+  ats: page
+  url: https://careers.swissre.com/
+- name: Swisslog
+  ats: page
+  url: https://www.kuka.com/careers
+- name: Synechron
+  ats: page
+  url: https://www.synechron.com/careers
+- name: Syngenta
+  ats: page
+  url: https://jobs.syngenta.com/
+- name: Talentica Software
+  ats: page
+  url: https://www.talentica.com/careers/
+- name: Tally Solutions
+  ats: page
+  url: https://tallysolutions.com/careers/
+- name: Tata AutoComp
+  ats: page
+  url: https://careers.tataautocomp.com/
+- name: Tata Elxsi
+  ats: page
+  url: https://www.tataelxsi.com/careers
+- name: Tata Motors
+  ats: page
+  url: https://careers.tatamotors.com/
+- name: Tata Play
+  ats: page
+  url: https://www.tataplay.com/dth/careers
+- name: TatvaSoft
+  ats: page
+  url: https://www.tatvasoft.com/career
+- name: Tavant
+  ats: page
+  url: https://tavant.com/careers/
+- name: TaxBuddy
+  ats: page
+  url: https://www.taxbuddy.com/c/eduquity-career-tech
+- name: TCS
+  ats: page
+  url: https://www.tcs.com/careers
+- name: TE Connectivity
+  ats: page
+  url: https://careers.te.com/
+- name: Tech Mahindra
+  ats: page
+  url: https://careers.techmahindra.com/
+- name: Tech Prescient
+  ats: page
+  url: https://www.techprescient.com/careers/
+- name: Tech9
+  ats: page
+  url: https://ats.rippling.com/tech9/jobs
+- name: Technip Energies
+  ats: page
+  url: https://www.ten.com/en/careers/join-graduate
+- name: TechVerito
+  ats: page
+  url: https://techverito.com/careers
+- name: Tejas Networks
+  ats: page
+  url: https://www.tejasnetworks.com/careers/
+- name: Temenos
+  ats: page
+  url: https://www.temenos.com/about-us/careers/
+- name: Teradata
+  ats: page
+  url: https://careers.teradata.com/jobs
+- name: Terex
+  ats: page
+  url: https://www.terex.com/careers
+- name: Tessolve
+  ats: page
+  url: https://careers.tessolve.com/in/en
+- name: Tetra Pak
+  ats: page
+  url: https://www.tetrapak.com/about-tetra-pak/careers
+- name: Thermax
+  ats: page
+  url: https://www.thermaxglobal.com/people/careers
+- name: Thermo Fisher Scientific
+  ats: page
+  url: https://jobs.thermofisher.com/global/en
+- name: Thomson Reuters
+  ats: page
+  url: https://www.thomsonreuters.com/en/careers
+- name: Thoughtworks
+  ats: page
+  url: https://www.thoughtworks.com/careers
+- name: TIAA
+  ats: page
+  url: https://careers.tiaa.org/
+- name: Timken
+  ats: page
+  url: https://careers.timken.com/
+- name: TK Elevator
+  ats: page
+  url: https://jobs.tkelevator.com/en
+- name: Travelport
+  ats: page
+  url: https://www.travelport.com/careers
+- name: Trellix
+  ats: page
+  url: https://careers.trellix.com/
+- name: Tricentis
+  ats: page
+  url: https://www.tricentis.com/company/careers
+- name: Tudip Technologies
+  ats: page
+  url: https://tudip.com/jobs/
+- name: Ubisoft
+  ats: page
+  url: https://www.ubisoft.com/en-us/company/careers
+- name: UBS
+  ats: page
+  url: https://www.ubs.com/global/en/careers.html
+- name: UKG
+  ats: page
+  url: https://www.ukg.com/company/careers
+- name: Unbox Robotics
+  ats: page
+  url: https://unboxrobotics.com/careers
+- name: Unicommerce
+  ats: page
+  url: https://services.unicommerce.com/aboutus/careers
+- name: Unilever
+  ats: page
+  url: https://careers.unilever.com/en
+- name: Uniphore
+  ats: page
+  url: https://www.uniphore.com/careers/
+- name: Uno Minda
+  ats: page
+  url: https://unominda.com/career
+- name: UPL
+  ats: page
+  url: https://careers.upl-ltd.com/search/
+- name: Upside Learning
+  ats: page
+  url: https://upsidelearning.com/careers/
+- name: UST
+  ats: page
+  url: https://www.ust.com/en/careers
+- name: Valeo
+  ats: page
+  url: https://www.valeo.com/en/careers/
+- name: Vanderlande
+  ats: page
+  url: https://careers.vanderlande.com/
+- name: Vayana
+  ats: page
+  url: https://www.vayana.com/careers/
+- name: Vayavya Labs
+  ats: page
+  url: https://vayavyalabs.com/careers/
+- name: Vector Informatik
+  ats: page
+  url: https://join.vector.com/content/all_jobs/?locale=en_GB
+- name: Veeam
+  ats: page
+  url: https://careers.veeam.com/
+- name: Veeva Systems
+  ats: page
+  url: https://careers.veeva.com/
+- name: Verizon
+  ats: page
+  url: https://mycareer.verizon.com/career-paths/
+- name: Vestas
+  ats: page
+  url: https://careers.vestas.com/
+- name: Vinculum
+  ats: page
+  url: https://www.vinculumgroup.com/career/
+- name: Vinsys
+  ats: page
+  url: https://www.vinsys.com/career
+- name: Virtusa
+  ats: page
+  url: https://www.virtusa.com/careers
+- name: Visa
+  ats: page
+  url: https://www.visa.com/en-us/careers
+- name: Visteon
+  ats: page
+  url: https://www.visteon.com/careers/join-us/default.aspx
+- name: Vodafone Idea
+  ats: page
+  url: https://www.myvi.in/careers
+- name: Volkswagen Group Technology Solutions India
+  ats: page
+  url: https://jobs.volkswagen-group.com/
+- name: Volvo Cars
+  ats: page
+  url: https://jobs.volvocars.com/
+- name: Volvo Group
+  ats: page
+  url: https://jobs.volvogroup.com/
+- name: VTEST
+  ats: page
+  url: https://vtestcorp.com/careers/
+- name: Vyapar
+  ats: page
+  url: https://vyaparapp.in/careers
+- name: Wabtec
+  ats: page
+  url: https://careers.wabtec.com/
+- name: Waters
+  ats: page
+  url: https://www.waters.com/nextgen/in/en/about-waters/careers.html
+- name: Webasto
+  ats: page
+  url: https://jobs.webasto.com/
+- name: Western Digital
+  ats: page
+  url: https://www.westerndigital.com/careers
+- name: Westernacher Consulting
+  ats: page
+  url: https://westernacher.com/careers-our-people/
+- name: Whatfix
+  ats: page
+  url: https://whatfix.com/careers
+- name: Wipro
+  ats: page
+  url: https://careers.wipro.com/
+- name: Wipro PARI
+  ats: page
+  url: https://wipropari.com/careers/
+- name: WisdmLabs
+  ats: page
+  url: https://wisdmlabs.com/careers/
+- name: WNS
+  ats: page
+  url: https://www.wns.com/about-us/careers
+- name: Wolters Kluwer
+  ats: page
+  url: https://careers.wolterskluwer.com/en
+- name: Workday
+  ats: page
+  url: https://www.workday.com/en-in/company/careers/overview.html
+- name: Worldline
+  ats: page
+  url: https://jobs.worldline.com/
+- name: Worley
+  ats: page
+  url: https://www.worley.com/en/careers
+- name: WTW
+  ats: page
+  url: https://careers.wtwco.com/
+- name: Xoriant
+  ats: page
+  url: https://careers.xoriant.com/in/en
+- name: YASH Technologies
+  ats: page
+  url: https://careers.yash.com/
+- name: Yaskawa
+  ats: page
+  url: https://www.yaskawa.com/about-us/careers
+- name: Yellow.ai
+  ats: page
+  url: https://yellow.ai/career/
+- name: Yodlee
+  ats: page
+  url: https://www.yodlee.com/company/careers
+- name: Yotta
+  ats: page
+  url: https://yotta.com/careers/
+- name: Zendesk
+  ats: page
+  url: https://www.zendesk.com/company/careers/
+- name: Zensar
+  ats: page
+  url: https://www.zensar.com/careers
+- name: Zeta
+  ats: page
+  url: https://www.zeta.tech/in/careers
+- name: ZF
+  ats: page
+  url: https://jobs.zf.com/
+- name: ZingHR
+  ats: page
+  url: https://www.zinghr.com/careers
+- name: Zoho
+  ats: page
+  url: https://www.zoho.com/careers/
+- name: ZS Associates
+  ats: page
+  url: https://jobs.zs.com/jobs
+- name: Zscaler
+  ats: page
+  url: https://www.zscaler.com/careers
+- name: Zycus
+  ats: page
+  url: https://zycus.talismatic.com/jobs

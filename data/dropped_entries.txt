@@ -1,0 +1,44 @@
+Adobe	domain does not match company name	https://careers.semrush.com/
+Amazon	not a job listing page	https://www.amazon.jobs/en/location/reno-area-nevada
+AstraZeneca	domain does not match company name	https://careers.alexion.com/
+Autodesk	not a job listing page	https://www.autodesk.com/careers/faq
+AXA	not a job listing page	https://careers.axa.com/faq
+Blinkit	points to a file, not a page	https://jobs.blinkit.com/config.js
+BNY	unrelated website	https://consumer.ftc.gov/articles/job-scams
+Brainstorm Force	not a job listing page	https://brainstormforce.com/join/make-your-own-job-profile/
+Cargill	country-specific job board outside India	https://jobs.cargill.ru/
+Coca-Cola	unrelated website	https://careers.innocentdrinks.co.uk/
+Codiant	not a job listing page	https://codiant.com/ai-recruitment-platform/
+Comcast	domain does not match company name	https://careers.sky.com/
+Crossover	points to a file, not a page	https://career.crossover.com/main.cf8b6dbf86140f94.js
+ElasticRun	points to a file, not a page	https://careers.elastic.run/assets/index-BhJ683mS.js
+Emerson	unrelated website	https://www.va.gov/careers-employment/
+G-Cube	domain does not match company name	https://www.gc-solutions.net/about-us/careers
+GitHub	unrelated website	https://github.com/q-job
+Harbinger Group	not a job listing page	https://www.harbingergroup.com/case-studies/integration-of-a-recruitment-portal-with-an-ats-system/
+HashiCorp	unrelated website	https://discuss.hashicorp.com/tag/jobs/51
+Henkel	domain does not match company name	https://jobs.atp-ag.com/
+HROne	not a job listing page	https://hrone.cloud/tag/recruitment/
+Informatica	not a job listing page	https://www.salesforce.com/company/careers/culture/
+InMobi	domain does not match company name	https://glance.com/careers
+Intel	not a job listing page	https://www.intel.com/content/www/us/en/jobs/benefits.html
+IQVIA	unrelated website	https://careers.usnews.com/companies/iqvia-39103858
+Jacobs	domain does not match company name	https://www.paconsulting.com/careers
+Keysight Technologies	not a job listing page	https://jobs.keysight.com/awards
+KION Group	not a job listing page	https://www.kiongroup.com/en/Careers/FAQs/
+Kuehne+Nagel	country-specific page outside India	https://jobs.kuehne-nagel.com/de/de
+KUKA	domain does not match company name	https://www.swisslog.com/vacancies
+MathWorks	not a job listing page	https://www.mathworks.com/company/jobs/apply/sign_in
+MediBuddy	not a job listing page	https://surgeries.medibuddy.in/health-services/indore-job-openings
+Morgan Stanley	country-specific job board outside India	https://careers.morganstanley.com.cn/
+Northern Trust	country-specific page outside India	https://www.northerntrust.com/japan/about-us/careers
+NVIDIA	unrelated website	https://consumer.ftc.gov/articles/job-scams
+Optum	domain does not match company name	https://www.atriushealth.org/careers
+Salesforce	not a job listing page	https://www.salesforce.com/blog/careers/
+Sopra Steria	country-specific job board outside India	https://careers.soprasteria.be/
+Stantec	unrelated website	https://view.ceros.com/stantec/careers-9?heightOverride=2087&tabletHeightOverride=2193&mobileHeightOverride=2404
+Syneos Health	not a job listing page	https://www.syneoshealth.com/solutions/clinical-development/patient-recruitment-and-retention
+Teleperformance	country-specific job board outside India	https://jobs.teleperformance.nl/
+Trane Technologies	unrelated website	https://consumer.ftc.gov/articles/job-scams
+Tredence	not a job listing page	https://www.tredence.com/careers/greatest-of-ai
+Veradigm	not a job listing page	https://veradigm.com/about-veradigm/careers/culture/

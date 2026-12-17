@@ -1,0 +1,55 @@
+# Watchlist of companies. Add / remove freely.
+#
+# ats: greenhouse | lever | ashby | smartrecruiters | workable | page
+#   slug = the company id in its job-board URL
+#     greenhouse:      boards.greenhouse.io/<slug>
+#     lever:           jobs.lever.co/<slug>
+#     ashby:           jobs.ashbyhq.com/<slug>
+#     smartrecruiters: jobs.smartrecruiters.com/<slug>
+#     workable:        apply.workable.com/<slug>
+#   page = a custom careers page; we only watch it for changes (alert says "page changed")
+#
+# IMPORTANT: slugs below are best guesses. The first run prints a warning for every
+# slug that returns 404 - fix or delete those lines. Check a slug by opening the URL
+# pattern above in your browser.
+
+companies:
+  # ---- Product / tech companies with Pune presence (ATS slugs to verify) ----
+  - {name: Persistent Systems,  ats: page, url: "https://www.persistent.com/careers/"}
+  - {name: Druva,               ats: greenhouse, slug: druva}
+  - {name: Zendesk,             ats: greenhouse, slug: zendesk}
+  - {name: Citrix / Cloud Software Group, ats: page, url: "https://www.cloud.com/careers"}
+  - {name: Cloudera,            ats: greenhouse, slug: cloudera}
+  - {name: Databricks,          ats: greenhouse, slug: databricks}
+  - {name: Nutanix,             ats: greenhouse, slug: nutanix}
+  - {name: Hashedin by Deloitte, ats: page, url: "https://hashedin.com/careers/"}
+  - {name: Pubmatic,            ats: greenhouse, slug: pubmatic}
+  - {name: Amazon (Pune/Mumbai), ats: page, url: "https://www.amazon.jobs/en/search?base_query=data&loc_query=Pune"}
+  - {name: Barclays Pune,       ats: page, url: "https://search.jobs.barclays/search-jobs/Pune"}
+  - {name: Mastercard Pune,     ats: page, url: "https://careers.mastercard.com/us/en/search-results?keywords=data&location=Pune"}
+  - {name: Thoughtworks,        ats: greenhouse, slug: thoughtworks}
+  - {name: Quantiphi,           ats: page, url: "https://quantiphi.com/careers/"}
+  - {name: Fractal Analytics,   ats: page, url: "https://fractal.ai/careers/"}
+  - {name: Tredence,            ats: page, url: "https://www.tredence.com/careers"}
+  - {name: Mu Sigma,            ats: page, url: "https://www.mu-sigma.com/careers"}
+  - {name: Eaton Pune,          ats: page, url: "https://jobs.eaton.com/"}
+  - {name: Cummins,             ats: page, url: "https://cummins.jobs/"}
+  - {name: Siemens (Pune),      ats: page, url: "https://jobs.siemens.com/careers?location=Pune"}
+
+  # ---- Startups using public ATS boards (good for internships) ----
+  - {name: Razorpay,            ats: greenhouse, slug: razorpaysoftwareprivatelimited}
+  - {name: Postman,             ats: greenhouse, slug: postman}
+  - {name: Freshworks,          ats: page, url: "https://www.freshworks.com/company/careers/"}
+  - {name: CRED,                ats: lever, slug: cred}
+  - {name: Meesho,              ats: lever, slug: meesho}
+  - {name: Groww,               ats: lever, slug: groww}
+  - {name: Dream11,             ats: lever, slug: dreamsports}
+  - {name: Zeta,                ats: lever, slug: zeta}
+  - {name: Sarvam AI,           ats: ashby, slug: sarvam}
+  - {name: Gupshup,             ats: lever, slug: gupshup}
+  - {name: Pine Labs,           ats: lever, slug: pinelabs}
+  - {name: Whatfix,             ats: lever, slug: whatfix}
+  - {name: Highradius,          ats: page, url: "https://www.highradius.com/careers/"}
+  - {name: Bosch,               ats: smartrecruiters, slug: BoschGroup}
+  - {name: Visa,                ats: smartrecruiters, slug: Visa}
+  - {name: Wipro,               ats: smartrecruiters, slug: Wipro}

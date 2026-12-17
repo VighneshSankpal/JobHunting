@@ -1,0 +1,4 @@
+requests>=2.31
+pyyaml>=6.0
+# optional: LLM re-scoring of borderline jobs (set scoring.use_llm: true + ANTHROPIC_API_KEY)
+anthropic>=0.40

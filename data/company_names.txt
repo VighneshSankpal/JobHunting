@@ -1,0 +1,219 @@
+# One company per line (# = comment). Plain names are fine - discover.py works out the job-board slug.
+# Seed list: employers with Pune / Mumbai / Nagpur offices that hire data, AI/ML and software freshers.
+# Add more from: Naukri/LinkedIn company pages, Hinjewadi / Kharadi / Magarpatta park directories,
+# NASSCOM and Tracxn "Pune startups" lists, and companies seen in your own job alerts.
+
+# --- Product & SaaS (Pune) ---
+Persistent Systems
+Druva
+Icertis
+Qualys
+PubMatic
+Zensar
+Cybage
+Calsoft
+BMC Software
+Bentley Systems
+Avaya
+Amdocs
+Synechron
+Netcracker
+Mastek
+KPIT
+Vertiv
+Veritas
+Nutanix
+Cloudera
+Informatica
+Persistent
+Sungard
+Allscripts
+Tavant
+Coupa
+Zycus
+Pega
+Harbinger Group
+Eaton
+Cummins
+Thoughtworks
+Nvidia
+VMware
+Symantec
+Gupshup
+Whatfix
+Zeta
+Mindtickle
+Postman
+Freshworks
+Chargebee
+Razorpay
+Cred
+Groww
+Meesho
+Dream11
+Pine Labs
+PhonePe
+Paytm
+Zomato
+Swiggy
+Flipkart
+Ola
+Urban Company
+Nykaa
+Delhivery
+Lenskart
+Myntra
+Sharechat
+Dunzo
+Slice
+Jar
+Fi Money
+Navi
+Zerodha
+Upstox
+Cars24
+Spinny
+Licious
+InMobi
+Games24x7
+MPL
+Sarvam AI
+Krutrim
+Observe.AI
+Uniphore
+Yellow.ai
+Haptik
+Gramener
+Fractal Analytics
+Tredence
+Quantiphi
+Mu Sigma
+LatentView
+Tiger Analytics
+Sigmoid
+Course5
+Absolutdata
+ZS Associates
+Affine
+Bridgei2i
+Nagarro
+EPAM
+Globant
+Thoughtworks
+Databricks
+Snowflake
+Confluent
+MongoDB
+Elastic
+GitLab
+Atlassian
+Twilio
+Okta
+Datadog
+HashiCorp
+Cloudflare
+Stripe
+Airbnb
+Uber
+Lyft
+Coinbase
+Robinhood
+Rippling
+Deel
+Gusto
+Brex
+Ramp
+Plaid
+Instacart
+DoorDash
+Pinterest
+Reddit
+Discord
+Figma
+Notion
+Canva
+Dropbox
+Box
+Zoom
+Slack
+Asana
+Monday.com
+Miro
+Intercom
+Zendesk
+HubSpot
+Salesforce
+ServiceNow
+Workday
+SAP
+Oracle
+Adobe
+Intuit
+Autodesk
+PayPal
+Visa
+Mastercard
+American Express
+Capital One
+JPMorgan Chase
+Goldman Sachs
+Morgan Stanley
+Barclays
+Deutsche Bank
+UBS
+Citi
+Fiserv
+FIS
+Worldline
+Wipro
+Infosys
+TCS
+HCLTech
+Tech Mahindra
+LTIMindtree
+Mphasis
+Coforge
+Hexaware
+Capgemini
+Accenture
+Cognizant
+IBM
+Capco
+Bosch
+Siemens
+Honeywell
+Schneider Electric
+ABB
+Emerson
+Rockwell Automation
+Mercedes-Benz Research and Development India
+Tata Technologies
+Tata Elxsi
+Mahindra
+Bajaj Auto
+Forbes Marshall
+Sandvik
+Atlas Copco
+Alfa Laval
+John Deere
+Kone
+Thermax
+Amazon
+Microsoft
+Google
+Meta
+Apple
+Netflix
+Intel
+Qualcomm
+AMD
+Texas Instruments
+Synopsys
+Cadence
+Arista Networks
+Cisco
+Juniper Networks
+Palo Alto Networks
+CrowdStrike
+Fortinet
+Zscaler
